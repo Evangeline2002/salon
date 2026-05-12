@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&display=swap');
+
+:root {
+  --primary-color: #ff4d4d; /* Red */
+  --primary-gradient: linear-gradient(135deg, #ff4d4d 0%, #ff1a1a 100%);
+  --dark-bg: #000000;
+  --darker-bg: #0a0a0a;
+  --text-white: #ffffff;
+  --text-muted: #b0b0b0;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Outfit', sans-serif;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--dark-bg);
+  color: var(--text-white);
+  overflow-x: hidden;
+  line-height: 1.7;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6, .serif {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h1 { letter-spacing: -0.04em; }
+h2 { letter-spacing: -0.03em; }
+
+.text-uppercase {
+  letter-spacing: 0.15em !important;
+}
+
+p, span, li {
+  font-family: var(--font-body);
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+  font-weight: 300;
+}
+
+.card, .glass-card {
+  background: rgba(255, 255, 255, 0.05) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+}
+
+.breadcrumb {
+  background: #0a0a0a !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+h1, h2, h3, h4, h5, h6, .serif {
+  font-family: 'Playfair Display', serif;
+}
+ 
+/* Reveal on Scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+ 
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+ 
+.transition-all { transition: all 0.3s ease; }
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Fluid Typography and Spacing */
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 1200px) {
+  html { font-size: 15px; }
+}
+
+@media (max-width: 991px) {
+  html { font-size: 14px; }
+  .py-5 { padding-top: 3.5rem !important; padding-bottom: 3.5rem !important; }
+}
+
+@media (max-width: 767px) {
+  html { font-size: 13px; }
+  .display-2 { font-size: 3.5rem !important; }
+  .display-4 { font-size: 2.5rem !important; }
+  .display-5 { font-size: 2.2rem !important; }
+  .py-5 { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+}
+
+/* Mobile-Friendly Buttons */
+.btn {
+  padding: 0.8rem 2rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 575px) {
+  .btn {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  .banner_btn {
+    flex-direction: column;
+  }
+}
+
+/* Section Reveal Adjustments */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Card Hover Effects */
+.transition-up {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.transition-up:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(212, 175, 55, 0.15) !important;
+}
+
+/* Navigation Polish */
+.nav-link {
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--primary-color);
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-color);
+}
+
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.btn-primary {
+  background: var(--primary-gradient) !important;
+  border: none !important;
+  color: white !important;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 140, 0, 0.2);
+}
+
+.btn-outline-primary {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary-gradient) !important;
+  color: white !important;
+}
+
+.btn-white {
+  background-color: white;
+  color: black;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-white:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+}
+
+/* Single-Line Navbar Refinements */
+.main_menu {
+  transition: all 0.3s ease;
+}
+
+.main_menu.sticky {
+  padding: 10px 0 !important;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+  position: relative;
+  padding: 10px 15px !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--primary-color);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+  width: 70%;
+}
+
+.badge {
+  background: var(--primary-color) !important;
+}
+
+.dropdown-item {
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.dropdown-item:hover {
+  background: rgba(255, 77, 77, 0.05);
+  color: var(--primary-color);
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding: 20px 0;
+  }
+}
